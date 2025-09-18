@@ -1,0 +1,129 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap');
+
+
+body {
+  font-family: "Bitcount Single", system-ui;
+  font-weight: 700;
+  font-size: 16px;
+  margin: 0;
+  line-height: 1.6;
+  background-color: #fff;
+  color: #333;
+}
+
+h1 {
+  color: crimson;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+h2 {
+  color: rosybrown;
+  font-family: "Bitcount Single", system-ui;
+  font-weight: 400;
+  margin: 1rem 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+
+.navbar {
+  background: #333;
+}
+
+.navbar a {
+  color: white !important;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+footer a {
+  color: white;
+  margin: 0 10px;
+}
+
+footer a:hover {
+  color: crimson;
+}
+
+footer i {
+  font-size: 1.5rem;
+}
+
+
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.caja {
+  flex: 1 1 300px;
+  background-color: lightyellow;
+  border: 2px solid red;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+
+.sobre-mi {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  align-items: center;
+}
+
+.sobre-texto {
+  flex: 1;
+}
+
+.sobre-img img {
+  border-radius: 10px;
+  max-width: 350px;
+}
+
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+    margin: 5px;
+  }
+
+  .sobre-mi {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .sobre-img img {
+    max-width: 100%;
+    margin-top: 20px;
+  }
+
+  .contenedor {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .caja {
+    width: 100%;
+  }
+}
+

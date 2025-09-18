@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap');
+
+$color-primary: crimson;
+$color-secondary: rosybrown;
+$color-bg: #fff;
+$color-text: #333;
+$color-navbar: #333;
+$color-footer: #222;
+
+body {
+  font-family: "Bitcount Single", system-ui;
+  font-weight: 700;
+  font-size: 16px;
+  margin: 0;
+  line-height: 1.6;
+  background-color: $color-bg;
+  color: $color-text;
+}
+
+h1 {
+  color: $color-primary;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+h2 {
+  color: $color-secondary;
+  font-family: "Bitcount Single", system-ui;
+  font-weight: 400;
+  margin: 1rem 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+
+  background: $color-navbar;
+
+  a {
+    color: white !important;
+    font-size: 1rem;
+    text-decoration: none;
+  }
+
+
+
+footer {
+  background: $color-footer;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+
+  a {
+    color: white;
+    margin: 0 10px;
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+
+  i {
+    font-size: 1.5rem;
+  }
+}
+
+
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+
+  .caja {
+    flex: 1 1 300px;
+    background-color: lightyellow;
+    border: 2px solid red;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+  }
+}
+
+
+.sobre-mi {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  align-items: center;
+
+  .sobre-texto {
+    flex: 1;
+  }
+
+  .sobre-img {
+    img {
+      border-radius: 10px;
+      max-width: 350px;
+    }
+  }
+}
+
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+    margin: 5px;
+  }
+
+  .sobre-mi {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+
+    .sobre-img img {
+      max-width: 100%;
+      margin-top: 20px;
+    }
+  }
+
+  .contenedor {
+    flex-direction: column;
+    align-items: stretch;
+
+    .caja {
+      width: 100%;
+    }
+  }
+}
